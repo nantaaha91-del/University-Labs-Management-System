@@ -36,16 +36,14 @@ Technologies Used
 
 * MySQL
 * MySQL Workbench
-* SQL
-Team Members
-
-1. Mohammed Hassan Lugbi – محمد حسن جابر لغبي
-2. Moayed Al-Malki – مؤيد المالكي
-Project Files
-
+* SQLProject
 * University_Labs_Project.sql – Database script.
 * ER DEGREM.png – Entity Relationship Diagram.
 
 Author
 
 University Database Project
+Team Members
+
+1. Mohammed Hassan Lugbi – محمد حسن جابر لغبي
+2. Moayed Al-Malki – مؤيد المالكي
