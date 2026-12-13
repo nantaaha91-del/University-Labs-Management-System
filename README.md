@@ -37,7 +37,10 @@ Technologies Used
 * MySQL
 * MySQL Workbench
 * SQL
+Team Members
 
+1. Mohammed Hassan Lugbi – محمد حسن جابر لغبي
+2. Moayed Al-Malki – مؤيد المالكي
 Project Files
 
 * University_Labs_Project.sql – Database script.
